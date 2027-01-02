@@ -31,6 +31,15 @@
       "publishWorkflow": "publish-explorer.yml"
     },
     {
+      "name": "SC",
+      "docs": [
+        "assets"
+      ],
+      "qaIssue": null,
+      "qaWorkflow": null,
+      "publishWorkflow": null
+    },
+    {
       "name": "Documentation-Pipeline",
       "docs": [
         "Documentation"
